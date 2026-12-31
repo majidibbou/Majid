@@ -1,0 +1,135 @@
+<resources>
+    <string name="app_name">محاكي النوتش</string>
+
+    <!-- Navigation -->
+    <string name="nav_preview">المعاينة</string>
+    <string name="nav_activities">الأنشطة</string>
+    <string name="nav_customize">التخصيص</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Headers -->
+    <string name="preview_title">الجزيرة الديناميكية</string>
+    <string name="preview_subtitle">اضغط للتوسيع • اضغط مطولاً للتحكم الكامل</string>
+    <string name="activities_title">الأنشطة الحية</string>
+    <string name="activities_subtitle">اختر نشاطاً لتجربته فوراً في النوتش</string>
+    <string name="customize_title">تخصيص الشكل</string>
+    <string name="customize_subtitle">اضبط الأبعاد والموقع ونمط التوهج</string>
+    <string name="settings_title">الإعدادات والنظام</string>
+    <string name="settings_subtitle">ربط حقيقي مع حالة الجهاز والاستجابة</string>
+
+    <!-- Fullscreen / Quick actions -->
+    <string name="action_fullscreen_enter">معاينة كاملة</string>
+    <string name="action_fullscreen_exit">إنهاء المعاينة</string>
+    <string name="action_collapse">طي</string>
+    <string name="action_expand">توسيع</string>
+    <string name="action_reset">إعادة الضبط</string>
+    <string name="action_answer">رد</string>
+    <string name="action_decline">رفض</string>
+    <string name="action_end_call">إنهاء</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_pause">إيقاف</string>
+    <string name="action_next">التالي</string>
+    <string name="action_previous">السابق</string>
+    <string name="action_start_timer">بدء</string>
+    <string name="action_reset_timer">تصفير</string>
+    <string name="action_flashlight">الكشاف</string>
+    <string name="action_ringer">الرنين</string>
+    <string name="action_silent">صامت</string>
+    <string name="action_vibrate">اهتزاز</string>
+    <string name="action_normal">عام</string>
+
+    <!-- Notch styles -->
+    <string name="style_dynamic_island">الجزيرة الديناميكية</string>
+    <string name="style_dynamic_island_desc">كبسولة عائمة تفاعلية بأسلوب الآيفون الحديث</string>
+    <string name="style_classic_notch">النوتش الكلاسيكي</string>
+    <string name="style_classic_notch_desc">حافة علوية متصلة بإطار الشاشة العلوي</string>
+    <string name="style_split_bubble">الفقاعة المزدوجة</string>
+    <string name="style_split_bubble_desc">كبسولة رئيسية مع فقاعة دائرية ثانية للأنشطة</string>
+    <string name="style_mini_pill">الكبسولة المصغرة</string>
+    <string name="style_mini_pill_desc">تصميم نحيف وأنيق يترك مساحة أكبر للشاشة</string>
+
+    <!-- Live Activities -->
+    <string name="activity_idle">وضع السكون</string>
+    <string name="activity_idle_desc">كبسولة سوداء نقية مع عدسة كاميرا ومستشعر</string>
+    <string name="activity_music">مشغل الموسيقى</string>
+    <string name="activity_music_desc">معاينة ألبوم وموجات صوتية وتحكم كامل</string>
+    <string name="activity_call">مكالمة واردة</string>
+    <string name="activity_call_desc">تنبيه مكالمة حي مع أزرار الرد والرفض</string>
+    <string name="activity_timer">مؤقت التركيز</string>
+    <string name="activity_timer_desc">عداد تنازلي حقيقي يعمل بالوقت الفعلي</string>
+    <string name="activity_battery">البطارية والشحن</string>
+    <string name="activity_battery_desc">قراءة حقيقية لنسبة شحن جهازك الحالية</string>
+    <string name="activity_ringer">الصامت والرنين</string>
+    <string name="activity_ringer_desc">حالة الصوت الفعلية للجهاز مع حركة الجرس</string>
+    <string name="activity_navigation">الملاحة المباشرة</string>
+    <string name="activity_navigation_desc">إرشادات الانعطاف والوقت المتبقي للوصول</string>
+    <string name="activity_airpods">السماعات اللاسلكية</string>
+    <string name="activity_airpods_desc">معاينة ربط السماعات ومستوى شحن العلبة</string>
+    <string name="activity_flashlight">الكشاف السريع</string>
+    <string name="activity_flashlight_desc">تشغيل وإطفاء فلاش الكاميرا الفعلي مباشرة</string>
+
+    <!-- Customization Labels -->
+    <string name="custom_section_style">نمط النوتش</string>
+    <string name="custom_section_dimensions">الأبعاد والموقع</string>
+    <string name="custom_section_glow">لون التوهج المحيط</string>
+    <string name="custom_section_wallpaper">خلفية المعاينة</string>
+    <string name="custom_width">العرض</string>
+    <string name="custom_height">الارتفاع</string>
+    <string name="custom_top_offset">الإزاحة من الأعلى</string>
+    <string name="custom_corner_radius">استدارة الحواف</string>
+    <string name="custom_glow_intensity">شدة التوهج</string>
+    <string name="custom_wallpaper_aurora">أورورا الليل</string>
+    <string name="custom_wallpaper_titanium">تيتانيوم الصحراء</string>
+    <string name="custom_wallpaper_obsidian">أسود OLED</string>
+
+    <!-- Glow accents -->
+    <string name="glow_obsidian">كلاسيكي نقي</string>
+    <string name="glow_electric_blue">أزرق كهربائي</string>
+    <string name="glow_aurora_violet">بنفسجي أورورا</string>
+    <string name="glow_emerald">أخضر زمردي</string>
+    <string name="glow_amber">كهرماني دافئ</string>
+    <string name="glow_coral">مرجاني مشرق</string>
+
+    <!-- Settings -->
+    <string name="settings_haptics">الاستجابة اللمسية (اهتزاز)</string>
+    <string name="settings_haptics_desc">اهتزاز خفيف عند فتح أو طي الجزيرة</string>
+    <string name="settings_show_camera">إظهار عدسة الكاميرا والمستشعر</string>
+    <string name="settings_show_camera_desc">رسم لمعة عدسة أمامية واقعية داخل الكبسولة</string>
+    <string name="settings_show_status_bar">إظهار شريط الحالة بجانب النوتش</string>
+    <string name="settings_show_status_bar_desc">عرض الساعة والشبكة والبطارية بأسلوب الآيفون</string>
+    <string name="settings_split_mode">تفعيل النشاط المزدوج</string>
+    <string name="settings_split_mode_desc">فصل فقاعة صغيرة عند تشغيل أكثر من نشاط</string>
+    <string name="settings_dark_theme">الوضع الداكن الفخم</string>
+    <string name="settings_dark_theme_desc">خلفية OLED داكنة لإبراز النوتش بشكل واقعي</string>
+    <string name="settings_device_section">حالة الجهاز الحقيقية</string>
+    <string name="settings_battery_label">مستوى البطارية</string>
+    <string name="settings_charging_yes">جاري الشحن</string>
+    <string name="settings_charging_no">غير متصل بالشاحن</string>
+    <string name="settings_ringer_label">وضع الصوت</string>
+    <string name="settings_flash_label">حالة الفلاش</string>
+    <string name="settings_flash_on">مضيء</string>
+    <string name="settings_flash_off">مطفأ</string>
+    <string name="settings_flash_unavailable">غير متوفر في هذا الجهاز</string>
+    <string name="settings_about_section">حول المحاكي</string>
+    <string name="settings_about_note">يعمل هذا المحاكي بالكامل داخل التطبيق دون طلب صلاحيات حساسة أو تراكبات خارجية مزعجة، مع قراءة حقيقية للبطارية وحالة الصوت والفلاش.</string>
+
+    <!-- Mock / Sample content strings -->
+    <string name="demo_badge">معاينة تفاعلية</string>
+    <string name="demo_song_title">أصداء منتصف الليل</string>
+    <string name="demo_song_artist">نسيم إلكتروني • ألبوم القمر</string>
+    <string name="demo_caller_name">أحمد المنصور</string>
+    <string name="demo_caller_label">مكالمة هاتفية • الجوال</string>
+    <string name="demo_caller_active">مكالمة جارية</string>
+    <string name="demo_nav_direction">انعطف يميناً بعد 350 م</string>
+    <string name="demo_nav_street">شارع الأمير محمد • الوصول خلال 8 د</string>
+    <string name="demo_airpods_name">سماعات برو</string>
+    <string name="demo_airpods_status">متصلة • إلغاء الضوضاء مفعل</string>
+    <string name="demo_lock_day">الخميس، 31 ديسمبر</string>
+    <string name="demo_timer_label">مؤقت التركيز</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_dynamic_island">الجزيرة الديناميكية التفاعلية</string>
+    <string name="cd_wallpaper_preview">خلفية شاشة المعاينة</string>
+    <string name="cd_album_art">غلاف الألبوم</string>
+    <string name="cd_caller_avatar">صورة المتصل</string>
+</resources>

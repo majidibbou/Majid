@@ -1,0 +1,6 @@
+{
+  "name": "محاكي النوتش",
+  "description": "محاكي تفاعلي للنوتش والجزيرة الديناميكية بأسلوب الآيفون مع الأنشطة الحية والتخصيص الكامل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
